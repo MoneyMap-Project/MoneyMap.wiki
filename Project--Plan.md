@@ -1,5 +1,12 @@
 The application will be implemented in TBC iterations. Each iteration has a duration of 1 week.
 
+## Timeline
+
+|   1    |                                 |
+|--------|---------------------------------|
+
+## Workflow
+Each iteration follows a structured workflow:
 
 ## Software Process
 Iterative and Incremental Development with 1 week iterations.
