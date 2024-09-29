@@ -74,9 +74,9 @@ To help users save money according to their goals within a specified time frame 
 ## Risks
 
 - **Limited development time** may constrain feature implementation.
-- **Dependency on user input**: Users may forget to log expenses, leading to inaccuracies.
+- **Dependency on user input**. Users may forget to log expenses, leading to inaccuracies.
 - **Economic factors**, such as inflation, could affect savings goals.
-- **Data privacy and security concerns**: Handling sensitive financial information requires strong security to prevent breaches or unauthorized access.
+- **Data privacy and security concerns**. Handling sensitive financial information requires strong security to prevent breaches or unauthorized access.
 
 ## References
 
