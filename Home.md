@@ -1,1 +1,2 @@
 ## Project documents
+* [Vision and Scope](https://github.com/MoneyMap-Project/MoneyMap/wiki/Vision-and-Scope)
