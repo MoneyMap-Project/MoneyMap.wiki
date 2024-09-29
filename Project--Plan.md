@@ -1,1 +1,1 @@
-.
+The application will be implemented in TBC iterations. Each iteration has a duration of 1 week.
