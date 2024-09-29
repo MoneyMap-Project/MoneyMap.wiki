@@ -10,7 +10,7 @@ Development will use an iterative process with as many iterations as needed.
 Each iteration has a length of 7 days, on Monday to Sunday every week.
 
 ## Project Documents
-Project documents and technical documents are stored in the project [wiki](https://github.com/SpezSpellz/SpezSpellz/wiki/) on Github.
+Project documents and technical documents are stored in the project [wiki](https://github.com/MoneyMap-Project/MoneyMap/wiki) on Github.
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository.
 Github issue tracker is used to record defects and other issues.
 
