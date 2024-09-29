@@ -1,9 +1,28 @@
 The application will be implemented in TBC iterations. Each iteration has a duration of 1 week.
 
+## Statement of Work
+The project will produce a web application for sharing the requirements as specified in [Requirements](https://github.com/MoneyMap-Project/MoneyMap/wiki/Requirements).
+
+The application will be written in Python and runnable on Windows, Linux, or MacOS hosts containing the required dependencies.
+
+## Development Process
+Development will use an iterative process with as many iterations as needed.
+Each iteration has a length of 7 days, on Monday to Sunday every week.
+
+## Project Documents
+Project documents and technical documents are stored in the project [wiki](https://github.com/SpezSpellz/SpezSpellz/wiki/) on Github.
+Tasks and other work for each iteration are recorded in a Github Project attached to the repository.
+Github issue tracker is used to record defects and other issues.
+
 ## Timeline
 
-|   1    |                                 |
-|--------|---------------------------------|
+|Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
+|:---------:|:---------:|:---------|:---------|
+|1|TBC.|1. Self study of using tools|Main user stories written, domain model approved by TA.|
+|   |   | - Figma, Django, HTML, CSS, Bootstrap|All docs on project wiki. |
+|   |   |2. Design example UX/UI|   |
+
+
 
 ## Workflow
 Each iteration follows a structured workflow:
