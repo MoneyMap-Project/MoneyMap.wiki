@@ -32,5 +32,5 @@
 
 ## Multi-Currency Support
 - Users can select which currency they want to save up money in each day.
-- This feature will use ExchangeRate-API [2].
+- This feature will use ExchangeRate-API.
 
