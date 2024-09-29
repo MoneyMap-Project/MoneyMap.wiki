@@ -28,18 +28,18 @@ Github issue tracker is used to record defects and other issues.
 Each iteration follows a structured workflow:
 
 ## Software Process
-Iterative and Incremental Development with 1 week iterations.
-Iteration plan with goal, milestones, and tasks updated before start of each iteration.
-Project board and Issue Tracker are kept up-to-date and show actual status.
-Github Flow to manage development using branches.
-Unit testing and code review of all code.
-Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.
+Iterative and Incremental Development with 1 week iterations.<br>
+Iteration plan with goal, milestones, and tasks updated before start of each iteration.<br>
+Project board and Issue Tracker are kept up-to-date and show actual status.<br>
+Github Flow to manage development using branches.<br>
+Unit testing and code review of all code.<br>
+Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.<br>
 
 ## Technology and Tools
-Python - programming language for server-side web application.
-Django web framework used for the application.
-Python extensions as needed, such as python-decouple to externalize configuration.
-Github as source code repository, issue tracking, and automatic testing.
-Github Wiki for project documents.
-Github Project for backlog, tasks, and work management.
-Visual Studio Code IDE and Pycharm for coding.
+Python - programming language for server-side web application.<br>
+Django web framework used for the application.<br>
+Python extensions as needed, such as python-decouple to externalize configuration.<br>
+Github as source code repository, issue tracking, and automatic testing.<br>
+Github Wiki for project documents.<br>
+Github Project for backlog, tasks, and work management.<br>
+Visual Studio Code IDE and Pycharm for coding.<br>
