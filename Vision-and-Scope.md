@@ -1,5 +1,3 @@
-# Vision and Scope
-
 ## Background
 
 Many individuals face challenges in managing their finances, especially when saving for specific goals with deadlines such as tuition fees, vacations, or special events. A 2023 survey by the National Financial Wellness Study reports that 60% of people experience stress over their financial management, with savings goals being a major concern [1]. The rising cost of living and the need to balance financial responsibilities make it difficult for many to save consistently.
