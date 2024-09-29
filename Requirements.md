@@ -1,4 +1,4 @@
-# Requirements
+
 ## Record Income and Expenses
 - Users can add their spending activities.
 - Add a description of the activity (e.g., receiving a salary of 10,000 baht, spending 500 baht).
