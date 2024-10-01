@@ -25,7 +25,7 @@ Github issue tracker is used to record defects and other issues.
 
 
 ## Workflow
-Each iteration follows a structured workflow:
+Each iteration begins on Monday and ends on Sunday. At the start of every iteration, the team reviews the documents to make updates. A goal for the iteration is specified in the Iteration Plan. Major work for the iteration is then defined and recorded in the plan.
 
 ## Software Process
 Iterative and Incremental Development with 1 week iterations.<br>
