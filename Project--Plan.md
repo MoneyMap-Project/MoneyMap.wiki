@@ -36,6 +36,9 @@ Github Flow to manage development using branches.<br>
 Unit testing and code review of all code.<br>
 Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.<br>
 
+## Communication
+We will communicate through project's Discord server.
+
 ## Technology and Tools
 Python - programming language for server-side web application.<br>
 Django web framework used for the application.<br>
