@@ -14,8 +14,12 @@ Project documents and technical documents are stored in the project [wiki](https
 Tasks and other work for each iteration are recorded in a Github Project attached to the repository.
 Github issue tracker is used to record defects and other issues.
 
-## Timeline
-
+# Timeline
+|Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
+|:---------:|:---------:|:---------|:---------|
+|1|10 Oct - 15 Oct.|1. Self study of using tools|Main user stories written, domain model approved by TA.|
+|   |   | - Figma, Django, HTML, CSS, Bootstrap|All docs on project wiki. |
+|   |   |2. Design example UX/UI|   |
 
 
 
