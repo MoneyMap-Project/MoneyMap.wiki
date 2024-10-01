@@ -7,7 +7,7 @@ The application will be written in Python and runnable on Windows, Linux, or Mac
 
 ## Development Process
 Development will use an iterative process with as many iterations as needed.
-Each iteration has a length of 7 days, on Monday to Sunday every week.
+Each iteration has a length of 7 days.
 
 ## Project Documents
 Project documents and technical documents are stored in the project [wiki](https://github.com/MoneyMap-Project/MoneyMap/wiki) on Github.
@@ -17,9 +17,10 @@ Github issue tracker is used to record defects and other issues.
 # Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
-|1|10 Oct - 15 Oct.|1. Self study of using tools|Main user stories written, domain model approved by TA.|
-|   |   | - Figma, Django, HTML, CSS, Bootstrap|All docs on project wiki. |
-|   |   |2. Design example UX/UI|   |
+|1|29 Sep - 5 Oct.|1. Setup repository for Money Map project|- Team members can clone project|
+|   |   |2. Create figma UX/UI for the project|- Complete figma prototype|
+|   |   |3. Build homepage of project |- Users can visit to homepage |
+
 
 
 
