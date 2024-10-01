@@ -17,10 +17,13 @@ Github issue tracker is used to record defects and other issues.
 # Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
-|1|29 Sep - 5 Oct.|1. Setup repository for Money Map project|- Team members can clone project|
+|1|29 Sep - 5 Oct|1. Setup repository for Money Map project|- Team members can clone project|
 |   |   |2. Create figma UX/UI for the project|- Complete figma prototype|
 |   |   |3. Build homepage of project |- Users can visit to homepage |
-
+|2|6 Oct - 12 Oct | | |
+|3|13 Oct - 19 Oct | | |
+|4|20 Oct - 26 Oct | | |
+|5|27 Oct - 2 Nov | | |
 
 
 
