@@ -16,15 +16,6 @@ Github issue tracker is used to record defects and other issues.
 
 ## Timeline
 
-|   Week    | Major Work and Features |
-|:---------:|-------------------------|
-|     1     |                         |
-
-### Milestones
-
-| Iteration | Milestone |
-|:---------:|-----------|
-|     1     |           |
 
 
 
