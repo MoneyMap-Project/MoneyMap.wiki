@@ -29,21 +29,21 @@ Each iteration has a length of 7 days.
 Each iteration begins on Monday and ends on Sunday. At the start of every iteration, the team reviews the documents to make updates. A goal for the iteration is specified in the Iteration Plan. Major work for the iteration is then defined and recorded in the plan.
 
 ## Software Process
-Iterative and Incremental Development with 1 week iterations.<br>
-Iteration plan with goal, milestones, and tasks updated before start of each iteration.<br>
-Project board and Issue Tracker are kept up-to-date and show actual status.<br>
-Github Flow to manage development using branches.<br>
-Unit testing and code review of all code.<br>
-Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.<br>
+* Iterative and Incremental Development with 1 week iterations.<br>
+* Iteration plan with goal, milestones, and tasks updated before start of each iteration.<br>
+* Project board and Issue Tracker are kept up-to-date and show actual status.<br>
+* Github Flow to manage development using branches.<br>
+* Unit testing and code review of all code.<br>
+* Retrospective at the end of each week. A summary of findings is added to each Iteration Plan.<br>
 
 ## Communication
-We will communicate through project's Discord server.
+We will use our project's Discord server for communication and hold weekly scrum meetings on a day we agree upon.
 
 ## Technology and Tools
-Python - programming language for server-side web application.<br>
-Django web framework used for the application.<br>
-Python extensions as needed, such as python-decouple to externalize configuration.<br>
-Github as source code repository, issue tracking, and automatic testing.<br>
-Github Wiki for project documents.<br>
-Github Project for backlog, tasks, and work management.<br>
-Visual Studio Code IDE and Pycharm for coding.<br>
+* Python - programming language for server-side web application.<br>
+* Django web framework used for the application.<br>
+* Python extensions as needed, such as python-decouple to externalize configuration.<br>
+* Github as source code repository, issue tracking, and automatic testing.<br>
+* Github Wiki for project documents.<br>
+* Github Project for backlog, tasks, and work management.<br>
+* Visual Studio Code IDE and Pycharm for coding.<br>
