@@ -9,11 +9,6 @@ The application will be written in Python and runnable on Windows, Linux, or Mac
 Development will use an iterative process with as many iterations as needed.
 Each iteration has a length of 7 days.
 
-## Project Documents
-Project documents and technical documents are stored in the project [wiki](https://github.com/MoneyMap-Project/MoneyMap/wiki) on Github.
-Tasks and other work for each iteration are recorded in a Github Project attached to the repository.
-Github issue tracker is used to record defects and other issues.
-
 # Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
