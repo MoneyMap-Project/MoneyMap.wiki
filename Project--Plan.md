@@ -16,11 +16,16 @@ Github issue tracker is used to record defects and other issues.
 
 ## Timeline
 
-|Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
-|:---------:|:---------:|:---------|:---------|
-|1|TBC.|1. Self study of using tools|Main user stories written, domain model approved by TA.|
-|   |   | - Figma, Django, HTML, CSS, Bootstrap|All docs on project wiki. |
-|   |   |2. Design example UX/UI|   |
+|   Week    | Major Work and Features |
+|:---------:|-------------------------|
+|     1     |                         |
+
+### Milestones
+
+| Iteration | Milestone |
+|:---------:|-----------|
+|     1     |           |
+
 
 
 
