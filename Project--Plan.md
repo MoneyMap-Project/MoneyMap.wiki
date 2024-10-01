@@ -24,8 +24,10 @@ Github issue tracker is used to record defects and other issues.
 |3|13 Oct - 19 Oct | | |
 |4|20 Oct - 26 Oct | | |
 |5|27 Oct - 2 Nov | | |
-
-
+|6|3 Nov - 9 Nov | | |
+|7|10 Nov - 16 Nov | | |
+|8|17 Nov - 23 Nov | | |
+|9|24 Nov - 30 Nov | | |
 
 
 ## Workflow
