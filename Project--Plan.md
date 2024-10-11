@@ -12,17 +12,17 @@ Each iteration has a length of 7 days.
 # Timeline
 |Iteration No. |Iteration Date|Major work & Goal(s)|Milestones|
 |:---------:|:---------:|:---------|:---------|
-|1|29 Sep - 5 Oct|1. Setup repository for Money Map project|- Team members can clone project to their local|
+|setup_project|29 Sep - 5 Oct|1. Setup repository for Money Map project|- Team members can clone project to their local|
 |   |   |2. Create figma UX/UI for the project|- Complete figma prototype|
 |   |   |3. Build homepage of project |- Users can visit to homepage |
-|2|6 Oct - 12 Oct|1. Build front-end for "Income and Expenses" page|- Users can visit to "Income and Expenses" page|
-|3|13 Oct - 19 Oct| | |
-|4|20 Oct - 26 Oct| | |
-|5|27 Oct - 2 Nov| | |
-|6|3 Nov - 9 Nov| | |
-|7|10 Nov - 16 Nov| | |
-|8|17 Nov - 23 Nov| | |
-|9|24 Nov - 30 Nov| | |
+|1|6 Oct - 12 Oct|1. Build front-end for "Income and Expenses" page|- Users can visit to "Income and Expenses" page|
+|2|13 Oct - 19 Oct| | |
+|3|20 Oct - 26 Oct| | |
+|4|27 Oct - 2 Nov| | |
+|5|3 Nov - 9 Nov| | |
+|6|10 Nov - 16 Nov| | |
+|7|17 Nov - 23 Nov| | |
+|8|24 Nov - 30 Nov| | |
 
 
 ## Workflow
