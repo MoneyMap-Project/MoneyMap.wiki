@@ -21,7 +21,7 @@ Example workflow:
 git checkout -b feature/user-authentication
 # Make changes and commit
 git push origin feature/user-authentication
-# Create pull request on GitHub/GitLab
+# Create pull request on GitHub
 ```
 
 ## 3. Naming Conventions
