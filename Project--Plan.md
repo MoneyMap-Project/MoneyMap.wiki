@@ -16,6 +16,8 @@ Each iteration has a length of 7 days.
 |   |   |2. Create figma UX/UI for the project|- Complete figma prototype|
 |   |   |3. Build homepage of project |- Users can visit to homepage |
 |1|6 Oct - 12 Oct|1. Build front-end for "Income and Expenses" page|- Users can visit to "Income and Expenses" page|
+|   |   |2. create homepage html|
+|   |   |3. Setup PostgreSQL database Django|
 |2|13 Oct - 19 Oct| | |
 |3|20 Oct - 26 Oct| | |
 |4|27 Oct - 2 Nov| | |
