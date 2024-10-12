@@ -1,7 +1,5 @@
 # Welcome to MoneyMap Project's Wiki
 
-<img width="1428" alt="image" src="https://github.com/user-attachments/assets/7fd5da23-3bca-44c0-a932-c0b9b30e596c">
-<img width="1429" alt="image" src="https://github.com/user-attachments/assets/1f742473-b554-4057-bff4-4b845cf2d2fd">
 
 
 # Information Hub
