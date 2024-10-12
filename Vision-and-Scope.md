@@ -82,3 +82,6 @@ To help users save money according to their goals within a specified time frame 
 
 [1] National Center for Education Statistics. (2023). Report on the Condition of Education 2023. Available online: https://nces.ed.gov/pubs2023/2023144.pdf  
 [2] ExchangeRate-API: https://www.exchangerate-api.com/
+
+## Mockup
+[https://www.figma.com/design/](https://www.figma.com/design/DL6u2nfmIVAC7yLFJCSOsC/MoneyMap?node-id=0-1&t=jLoMY0zR6qwCZbTg-1)
