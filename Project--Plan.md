@@ -14,14 +14,15 @@ Each iteration has a length of 7 days.
 |:---------:|:---------:|:---------|:---------|
 |setup_project|29 Sep - 5 Oct|1. Setup repository for Money Map project|- Team members can clone project to their local|
 |   |   |2. Create figma UX/UI for the project|- Complete figma prototype|
-|   |   |3. Build homepage of project |- Users can visit to homepage |
-|1|6 Oct - 12 Oct|1. Build front-end for "Income and Expenses" page|- Users can visit to "Income and Expenses" page|
-|   |   |2. create homepage html|- Users can visit to homepage |
-|   |   |3. Setup PostgreSQL database Django|- Team can use PostgreSQL database|
-|   |   |4. create base template|- can use base for another html|
-|   |   |5. design domain model|-Team design domain model|
-|2|13 Oct - 19 Oct| | |
-|3|20 Oct - 26 Oct| | |
+|1|6 Oct - 12 Oct|1. create homepage html|- Users can visit to homepage |
+|   |   |2. Setup PostgreSQL database Django|- Team can use PostgreSQL database|
+|   |   |3. create base template|- can use base for another html|
+|   |   |4. design domain model and class diagram|- Finish domain model and class diagram|
+|   |   |5. Setup TailWind|- Team can use TailWind|
+|2|13 Oct - 19 Oct|1. Build front-end for "Income and Expenses" page |- Users can visit to "Income and Expenses" page|
+|   |   |2. Create function for adding income&expenses|- User can add their income&expenses activities|
+|3|20 Oct - 26 Oct| 1. Build front-end for "Goals" page |- Users can visit to "Goals" page |
+|   |   | 2. Create function for adding goal| - User can add their goal and the app will display inforamtion|
 |4|27 Oct - 2 Nov| | |
 |5|3 Nov - 9 Nov| | |
 |6|10 Nov - 16 Nov| | |
