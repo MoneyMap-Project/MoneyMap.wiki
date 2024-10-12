@@ -128,35 +128,3 @@ class SavingsGoal:
 ```
 
 Remember to use tools like `flake8` or `pylint` to check your code for PEP 8 compliance.
-
-## 8. Multi-Currency Support
-
-When implementing multi-currency support using ExchangeRate-API:
-
-- Create a separate module for currency operations
-- Use environment variables to store API keys
-- Implement proper error handling for API requests
-- Cache exchange rates to reduce API calls
-
-Example:
-```python
-import os
-import requests
-from decimal import Decimal
-from functools import lru_cache
-
-API_KEY = os.getenv("EXCHANGERATE_API_KEY")
-BASE_URL = "https://v6.exchangerate-api.com/v6/{}/latest/THB"
-
-@lru_cache(maxsize=32)
-def get_exchange_rates():
-    response = requests.get(BASE_URL.format(API_KEY))
-    response.raise_for_status()
-    return response.json()["conversion_rates"]
-
-def convert_to_thb(amount: Decimal, from_currency: str) -> Decimal:
-    rates = get_exchange_rates()
-    if from_currency == "THB":
-        return amount
-    return amount / Decimal(str(rates[from_currency]))
-```
