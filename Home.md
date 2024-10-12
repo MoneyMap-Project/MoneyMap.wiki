@@ -1,6 +1,6 @@
 # Welcome to MoneyMap Project's Wiki
 
-
+<img width="1149" alt="image" src="https://github.com/user-attachments/assets/623bf3bb-9cbe-41d6-acd4-43f6587deac1">
 
 # Information Hub
 * [Vision and Scope](https://github.com/MoneyMap-Project/MoneyMap/wiki/Vision-and-Scope)
