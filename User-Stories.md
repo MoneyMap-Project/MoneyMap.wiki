@@ -1,7 +1,7 @@
 | ID  | Description | Acceptance Criteria |
 |-----|-------------|---------------------|
 | 1   | As a user, I want to set savings goals with clear deadlines, such as saving for a vacation or tuition. | On the "Goals" page, the user can set a topic, deadline, and the amount of money they want to save for their goal, and the app will display it.|
-| 2   | As a user, I want my daily savings target to adjust automatically based on how well I’ve been saving over time. |
+| 2   | As a user, I want my daily savings target to adjust automatically based on how well I’ve been saving over time. | On the "Goals" page, each goal you create will display the "Minimum Saving." This informs the user that if they want to save enough money to reach their goal by the specified deadline, they need to save at least the amount shown as the "Minimum Saving" per day.|
 | 3   | As a user, I want to manually log my income and daily expenses to understand my financial situation. | 
 | 4   | As a goal-oriented saver, I want to see a visual representation of my savings progress. | -  The system should provide a visual display showing the progress toward each savings goal. <br> - The progress should update in real time as new savings are added.|
 | 5   | As a student, I want to record daily expenses to understand my spending habits better. | - The system should allow users to input daily expenses, including amount, and date.<br> - Users should be able to edit or delete expense entries. |
