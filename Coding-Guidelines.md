@@ -1,8 +1,8 @@
-# Python Project Development Guidelines
+# Python Project Development Guidelines for MoneyMap
 
 ## 1. Environment Setup
 
-Ensure all necessary frameworks, packages, and libraries are installed for this project. You can install all dependencies from the `requirements.txt` file. This project will be developed using Python 3.11.
+Ensure all necessary frameworks, packages, and libraries are installed for the MoneyMap project. You can install all dependencies from the `requirements.txt` file. This project will be developed using Python 3.11.
 
 ```bash
 pip install -r requirements.txt
@@ -10,7 +10,7 @@ pip install -r requirements.txt
 
 ## 2. Version Control Practices
 
-Before working on a new function or feature, create a new branch. This practice facilitates easier review of previous work, bug fixing, and protects the main branch from erroneous code.
+Before working on a new feature for MoneyMap, create a new branch. This practice facilitates easier review of previous work, bug fixing, and protects the main branch from erroneous code.
 
 - Create a new branch for each feature or bugfix
 - Submit a pull request when ready to merge
@@ -18,72 +18,81 @@ Before working on a new function or feature, create a new branch. This practice 
 
 Example workflow:
 ```bash
-git checkout -b feature/user-authentication
-# Make changes and commit
-git push origin feature/user-authentication
-# Create pull request on GitHub
+git checkout -b feature/saving-goal-creation
+# Implement saving goal creation functionality
+git push origin feature/saving-goal-creation
+# Create pull request on GitHub/GitLab
 ```
 
 ## 3. Naming Conventions
 
-Use clear and descriptive names for functions, attributes, files, and directories. This improves code readability and maintainability.
+Use clear and descriptive names for functions, attributes, files, and directories related to MoneyMap features. This improves code readability and maintainability.
 
 Examples:
-- Functions: `calculate_total_income()`, `validate_user_input()`
-- Variables: `user_age`, `total_items_in_cart`
-- Classes: `UserAuthentication`, `PaymentProcessor`
-- Files: `database_connector.py`, `user_management.py`
-- Directories: `authentication/`, `api/`, `tests/`
+- Functions: `calculate_minimum_saving()`, `update_savings_progress()`
+- Variables: `user_goal_amount`, `savings_time_period`
+- Classes: `SavingsGoal`, `CurrencyConverter`
+- Files: `savings_tracker.py`, `goal_management.py`
+- Directories: `savings/`, `currency/`, `tests/`
 
 ## 4. Testing
 
-Write unit tests for models, views, and complex logic. This ensures code reliability and makes it easier to refactor in the future.
+Write unit tests for models, views, and complex logic in the MoneyMap app. This ensures code reliability and makes it easier to refactor in the future.
 
 Example using pytest:
 ```python
-def test_calculate_total_revenue():
-    assert calculate_total_revenue([100, 200, 300]) == 600
-    assert calculate_total_revenue([]) == 0
+def test_calculate_minimum_saving():
+    goal = SavingsGoal(amount=1000, period=365)  # 1000 baht in 1 year
+    assert calculate_minimum_saving(goal) == pytest.approx(2.74, 0.01)  # 2.74 baht per day
+
+def test_update_savings_progress():
+    goal = SavingsGoal(amount=1000, period=365)
+    update_savings_progress(goal, 100)  # Save 100 baht
+    assert goal.progress == pytest.approx(0.1, 0.01)  # 10% progress
 ```
 
 ## 5. Error Handling and Logging
 
-Provide developer-friendly error messages while logging detailed information. This aids in debugging and improves the overall developer experience.
+Provide developer-friendly error messages while logging detailed information for MoneyMap operations. This aids in debugging and improves the overall developer experience.
 
 Example:
 ```python
 import logging
 
-logging.basicConfig(level=logging.DEBUG, filename='app.log', format='%(asctime)s - %(levelname)s - %(message)s')
+logging.basicConfig(level=logging.DEBUG, filename='moneymap.log', format='%(asctime)s - %(levelname)s - %(message)s')
 
-def divide_numbers(a, b):
+def create_savings_goal(amount: float, period: int) -> SavingsGoal:
     try:
-        result = a / b
-    except ZeroDivisionError:
-        logging.error(f"Attempted to divide {a} by zero")
-        raise ValueError("Cannot divide by zero")
-    return result
+        goal = SavingsGoal(amount=amount, period=period)
+        goal.save()
+        logging.info(f"Created savings goal: {amount} baht over {period} days")
+        return goal
+    except ValueError as e:
+        logging.error(f"Failed to create savings goal: {str(e)}")
+        raise ValueError("Invalid savings goal parameters")
 ```
 
 ## 6. Type Hints
 
-Use Python's type hints to improve code readability and catch potential type-related errors early.
+Use Python's type hints to improve code readability and catch potential type-related errors early in the MoneyMap project.
 
 Example:
 ```python
 from typing import List, Dict
+from decimal import Decimal
 
-def process_user_data(user_id: int, user_info: Dict[str, str]) -> List[str]:
-    # Process user data
+def allocate_savings(saved_amount: Decimal, goals: List[SavingsGoal]) -> Dict[SavingsGoal, Decimal]:
+    # Allocate saved amount to different goals
     pass
 
-def calculate_average(numbers: List[float]) -> float:
-    return sum(numbers) / len(numbers)
+def convert_currency(amount: Decimal, from_currency: str, to_currency: str) -> Decimal:
+    # Convert amount between currencies
+    pass
 ```
 
 ## 7. Code Style
 
-Follow PEP 8 for Python code style. This ensures consistency across the project and improves readability.
+Follow PEP 8 for Python code style in the MoneyMap project. This ensures consistency across the project and improves readability.
 
 Key points:
 - Use 4 spaces for indentation
@@ -94,24 +103,60 @@ Key points:
 
 Example:
 ```python
-class UserAccount:
-    """Represents a user account in the system."""
+class SavingsGoal:
+    """Represents a savings goal in the MoneyMap system."""
 
-    def __init__(self, username: str, email: str):
-        self.username = username
-        self.email = email
+    def __init__(self, amount: Decimal, period: int, currency: str = "THB"):
+        self.amount = amount
+        self.period = period
+        self.currency = currency
+        self.progress = Decimal("0.0")
 
-    def update_email(self, new_email: str) -> None:
+    def update_progress(self, saved_amount: Decimal) -> None:
         """
-        Update the user's email address.
+        Update the progress of the savings goal.
 
         Args:
-            new_email (str): The new email address for the user.
+            saved_amount (Decimal): The amount saved towards this goal.
 
         Returns:
             None
         """
-        self.email = new_email
+        self.progress += saved_amount / self.amount
+        if self.progress > 1:
+            self.progress = Decimal("1.0")
 ```
 
 Remember to use tools like `flake8` or `pylint` to check your code for PEP 8 compliance.
+
+## 8. Multi-Currency Support
+
+When implementing multi-currency support using ExchangeRate-API:
+
+- Create a separate module for currency operations
+- Use environment variables to store API keys
+- Implement proper error handling for API requests
+- Cache exchange rates to reduce API calls
+
+Example:
+```python
+import os
+import requests
+from decimal import Decimal
+from functools import lru_cache
+
+API_KEY = os.getenv("EXCHANGERATE_API_KEY")
+BASE_URL = "https://v6.exchangerate-api.com/v6/{}/latest/THB"
+
+@lru_cache(maxsize=32)
+def get_exchange_rates():
+    response = requests.get(BASE_URL.format(API_KEY))
+    response.raise_for_status()
+    return response.json()["conversion_rates"]
+
+def convert_to_thb(amount: Decimal, from_currency: str) -> Decimal:
+    rates = get_exchange_rates()
+    if from_currency == "THB":
+        return amount
+    return amount / Decimal(str(rates[from_currency]))
+```
