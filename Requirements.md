@@ -18,6 +18,7 @@
   - For "average saving," it shows the average amount saved per day for that goal over time.
   - If the user save as recommended, the average saving will equal the minimum saving.
   - If the user doesn't save as recommended, the minimum saving will increase to help reach the goal within the specified time.
+
 2.3. Users shall be able to (click) to view the goal details, including a graph of money collected over time.
 
 2.4. There is a button that takes the user to another page, where they can:
