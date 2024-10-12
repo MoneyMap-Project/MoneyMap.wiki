@@ -84,4 +84,8 @@ To help users save money according to their goals within a specified time frame 
 [2] ExchangeRate-API: https://www.exchangerate-api.com/
 
 ## Mockup
-[https://www.figma.com/design/](https://www.figma.com/design/DL6u2nfmIVAC7yLFJCSOsC/MoneyMap?node-id=0-1&t=jLoMY0zR6qwCZbTg-1)
+
+<img width="1428" alt="image" src="https://github.com/user-attachments/assets/7fd5da23-3bca-44c0-a932-c0b9b30e596c">
+<img width="1429" alt="image" src="https://github.com/user-attachments/assets/1f742473-b554-4057-bff4-4b845cf2d2fd">
+
+[Prototype in Figma](https://www.figma.com/proto/DL6u2nfmIVAC7yLFJCSOsC/MoneyMap?node-id=0-1&t=jLoMY0zR6qwCZbTg-1)
