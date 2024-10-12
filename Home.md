@@ -1,4 +1,8 @@
-## Information Hub
+# Welcome to MoneyMap Project's Wiki
+
+<img width="1428" alt="image" src="https://github.com/user-attachments/assets/7fd5da23-3bca-44c0-a932-c0b9b30e596c">
+
+# Information Hub
 * [Vision and Scope](https://github.com/MoneyMap-Project/MoneyMap/wiki/Vision-and-Scope)
 * [User Stories](https://github.com/MoneyMap-Project/MoneyMap/wiki/User-Stories)
 * [Requirements](https://github.com/MoneyMap-Project/MoneyMap/wiki/Requirements)
