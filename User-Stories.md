@@ -9,6 +9,6 @@
 | 7   | As a user, I want to set specific savings goals with deadlines to work toward my financial targets. |
 | 8   | As a budget-conscious user, I want to track my unnecessary expenses daily. |
 | 9   | As a small business owner, I want to prioritize multiple savings goals (e.g., equipment, utilities) and know which to tackle first. |
-| 10  | As a salaryman, I want to view a summary of my income and expenses over different time frames to analyze patterns. | The summary of income and expenses is displayed for the selected time frame. | The system provides feedback for incorrect login attempts (e.g., "Invalid username or password"). |
-| 11  | As a remote consultant, I want secure login to protect sensitive financial information. |
+| 10  | As a salaryman, I want to view a summary of my income and expenses over different time frames to analyze patterns. | The summary of income and expenses is displayed for the selected time frame. |
+| 11  | As a remote consultant, I want secure login to protect sensitive financial information. | The system provides feedback for incorrect login attempts (e.g., "Invalid username or password").|
 | 12  | As an air hostess, I want to record my income and expenses in different local currencies while working abroad. | User can select different currencies when entering income or expenses. |
