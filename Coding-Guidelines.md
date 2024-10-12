@@ -29,7 +29,7 @@ git push origin feature/user-authentication
 Use clear and descriptive names for functions, attributes, files, and directories. This improves code readability and maintainability.
 
 Examples:
-- Functions: `calculate_total_revenue()`, `validate_user_input()`
+- Functions: `calculate_total_income()`, `validate_user_input()`
 - Variables: `user_age`, `total_items_in_cart`
 - Classes: `UserAuthentication`, `PaymentProcessor`
 - Files: `database_connector.py`, `user_management.py`
