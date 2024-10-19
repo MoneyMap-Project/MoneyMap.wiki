@@ -21,13 +21,16 @@ Each iteration has a length of 7 days.
 |   |   |5. Setup TailWind|- Team can use TailWind|
 |2|13 Oct - 19 Oct|1. Build front-end for "Income and Expenses" page |- Users can visit to "Income and Expenses" page|
 |   |   |2. Create function for adding income&expenses|- User can add their income&expenses activities|
-|3|20 Oct - 26 Oct| 1. Build front-end for "Goals" page |- Users can visit to "Goals" page |
-|   |   | 2. Create function for adding goal| - User can add their goal and the app will display inforamtion|
-|4|27 Oct - 2 Nov| | |
-|5|3 Nov - 9 Nov| | |
-|6|10 Nov - 16 Nov| | |
-|7|17 Nov - 23 Nov| | |
-|8|24 Nov - 30 Nov| | |
+|   |   |3. Build front-end for "Add MoneyFlow" page|- Users can visit to "Add MoneyFlow" page|
+|3|20 Oct - 26 Oct| 1. Build front-end for "History" page |- Users can visit to "History" page |
+|   |   | 2. Build front-end for "Detail" page | - Users can view their detail of financial history|
+|   |   | 3. Create function to view financial history | - Users can view their financial history|
+|4|27 Oct - 2 Nov| 1. Build front-end for "Goals" page |- Users can visit to "Goals" page |
+|   |   | 2. Build front-end for "Add Goals" page| - Users can visit to "Add Goals" page|
+|   |   | 3. Create function for adding goal| - User can add their goal and the app will display inforamtion|
+|5|3 Nov - 9 Nov| 1. Build front-end for "Goals Detail" page| - Users can visit to "Goals Detail" page |
+|6|10 Nov - 16 Nov|1. Refactor Code|- Makes the code cleaner and more readable.|
+|7|17 Nov - 23 Nov|1. Deploy MoneyMap WebApp|- User can visit MoneyMap WebApp through link |
 
 
 ## Workflow
