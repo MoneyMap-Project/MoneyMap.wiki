@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 Before working on a new feature for MoneyMap, create a new branch. This practice facilitates easier review of previous work, bug fixing, and protects the main branch from erroneous code.
 
-- Create a new branch for each feature or bugfix
+- Create a new branch for each feature or bugfix off the current iteration branch (e.g., `iteration1`, `iteration2`)
 - Submit a pull request when ready to merge
 - Request reviews from other team members before merging
 
