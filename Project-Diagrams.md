@@ -1,8 +1,9 @@
 ## Domain class diagram
 
-for Iteration1
+for Iteration1-2
 
-![](https://github.com/MoneyMap-Project/MoneyMap/blob/21ff7d4ae7a88888ed106c3486f721942e2a045c/photos/domain_model-iter1-edit2.png)
+![MoneyMap-Copy of domain_model drawio](https://github.com/user-attachments/assets/1ed0df7c-fd4a-4876-86eb-ae8fb9d96a84)
+
 Relationships:
 * User can have multiple Goals.
 * Goal can have multiple SavingsEntries.
