@@ -1,66 +1,127 @@
-## Installation and configuration
+# MoneyMap Installation Guide
 
-1. Clone the repository
-```
+## Prerequisites
+- Python 3.8 or higher
+- Docker and Docker Compose
+- Git
+- PostgreSQL (if not using Docker)
+
+## Installation Steps
+
+### 1. Clone and Setup
+```bash
+# Clone the repository
 git clone https://github.com/MoneyMap-Project/MoneyMap.git
-```
-2. Change directory to MoneyMap
-```
+
+# Navigate to project directory
 cd MoneyMap
 ```
-3. Create virtual environment
-```
+
+### 2. Virtual Environment Setup
+```bash
+# Create virtual environment
 python -m venv venv
+
+# Activate virtual environment
+# On MacOS/Linux:
+source venv/bin/activate
+# On Windows:
+venv\Scripts\activate
 ```
-4. Activate virtual environment
-    On MacOS or Linux:
-    ```
-    . venv/bin/activate
-    ```
-    On Windows:
-    ```
-    venv\Scripts\activate
-    ```
-5. Install required packages
-```
+
+### 3. Install Dependencies
+```bash
+# Install required packages
 pip install -r requirements.txt
 ```
-6. Set Up the Secret Key 
- - 6.1 open cmd then type "python"
-```
+
+### 4. Environment Configuration
+
+#### 4.1 Generate Secret Key
+```bash
+# Start Python interactive shell
 python
-```
- - 6.2 copy this line and place it in cmd
-```
+
+# In Python shell, run:
 from django.core.management.utils import get_random_secret_key
-```
- - 6.3 After that place this one in cmd
-```
 print(get_random_secret_key())
+
+# Exit Python shell
+exit()
 ```
- - 6.4 Now you will get the secret key, copy it and replace value of "SECRET_KEY" in sample.env
-On Linux/MacOS:
-- 6.5 create .env file and copy content in sample.env to .env
-7. Install Docker in case you don't have it yet.
-- 7.1 Run this command in terminal
+
+#### 4.2 Setup Environment File
+```bash
+# On MacOS/Linux:
+cp sample.env .env
+
+# On Windows (Command Prompt):
+copy sample.env .env
+
+# Edit .env file and replace SECRET_KEY with the generated key
 ```
+
+### 5. Docker Setup
+- Install Docker in case you don't have it yet
+```bash
+# Start Docker containers
 docker-compose up -d
+
+# Verify containers are running
+docker ps
 ```
-8. Run database migration
-```
+
+### 6. Database Setup
+```bash
+# Run migrations
 python manage.py migrate
-```
-9. Load initial data
-```
+
+# Load demo data
 python manage.py loaddata moneymap_demo_data.json
 ```
-10. Run server
-```
+
+### 7. Run Development Server
+```bash
+# Standard run
 python manage.py runserver
-```
-note: if css not show try to use
-```
+
+# If CSS is not loading, use insecure mode
 python manage.py runserver --insecure
 ```
 
+## Troubleshooting
 
+### CSS Not Loading
+If you encounter CSS loading issues:
+1. First try running with --insecure flag:
+```bash
+python manage.py runserver --insecure
+```
+2. If issues persist, check:
+   - `DEBUG` setting in your .env file
+   - Static files configuration in settings.py
+   - Browser console for specific errors
+
+### Docker Issues
+If Docker containers fail to start:
+1. Check Docker logs:
+```bash
+docker-compose logs
+```
+2. Ensure all required ports are available
+3. Try rebuilding containers:
+```bash
+docker-compose down
+docker-compose up --build -d
+```
+
+### Database Issues
+If you encounter database problems:
+```bash
+# Reset database
+python manage.py flush
+
+
+# Reload demo data
+python manage.py loaddata moneymap_demo_data.json
+```
