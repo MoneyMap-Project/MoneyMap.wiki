@@ -77,7 +77,7 @@ docker ps
 python manage.py migrate
 
 # Load demo data
-python manage.py loaddata moneymap_demo_data.json
+python manage.py loaddata data/moneymap_demo_data.json
 ```
 
 ### 7. Run Development Server
