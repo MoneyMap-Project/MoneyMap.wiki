@@ -11,3 +11,5 @@
 * [Proposal: vision and scope (google documents)](https://docs.google.com/document/d/1ZWp057AJyDSzAVIsVCRpwpO7o0_hMeEUh9LWbyQtgR0/edit)
 * [Project Diagrams](https://github.com/MoneyMap-Project/MoneyMap/wiki/Project-Diagrams)
 * [Installation](https://github.com/MoneyMap-Project/MoneyMap/wiki/Installation)
+
+# Presentation slides:
