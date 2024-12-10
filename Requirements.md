@@ -42,7 +42,6 @@
 
 ### Performance
 1. The app shall calculate and display financial information in real-time.
-2. Currency conversion operations shall be completed within 10 seconds.
 
 ### Reliability
 1. The app shall accurately track and calculate all financial data.
