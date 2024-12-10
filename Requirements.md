@@ -33,11 +33,6 @@
 6. Users can choose whether or not to add the saved amount to the income and expenses page.
   - If they choose to, the app will record the savings and deduct it from the remaining balance.
 
-### 3. Multi-Currency Support
-
-1. Users can select which currency they want to save up money in each day.
-
-2. This feature will use ExchangeRate-API [2].
 
 ## Non-Functional Requirements
 
