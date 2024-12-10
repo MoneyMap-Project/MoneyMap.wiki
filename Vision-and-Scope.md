@@ -60,9 +60,6 @@ To help users save money according to their goals within a specified time frame 
 - **Saving Tracking**:  
   Users can create a savings goal by entering an amount and a deadline. The app will calculate the minimum daily savings and track progress. It will adjust the savings targets based on how well the user has been saving. Users can view a visual representation of their progress, enter daily savings, and allocate savings to specific goals.
 
-- **Multi-Currency Support**:  
-  Users can select which currency they want to save money in, using ExchangeRate-API [2].
-
 ### Features that will NOT be developed:
 
 - Full-featured budgeting tools to maintain simplicity.
