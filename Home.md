@@ -21,4 +21,4 @@ Here are the key resources to better understand and contribute to the project:
 ---
 
 ## Presentation Slides
-Stay tuned! Presentation slides will be linked here when available.
+- **[Presentation Slides](https://docs.google.com/presentation/d/1YslKDZKMZiaHyZUDYCHBXzxY59GLwWuuRJUgLUbLNfA/edit?usp=sharing)**
